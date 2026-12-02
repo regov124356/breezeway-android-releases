@@ -1,0 +1,8 @@
+{
+  "versionName": "1.4.0",
+  "versionCode": 10400,
+  "notes": "- Własne zdjęcie dla każdego wymagania w zadaniu (aparat lub galeria)\n- Zdjęcie dla całego zadania także z aparatu\n- Podsumowanie zdjęć przed zakończeniem",
+  "apkUrl": "https://raw.githubusercontent.com/regov124356/breezeway-android-releases/main/BWTasks-1.4.0.apk",
+  "size": 11325252,
+  "date": "2026-12-02T19:29:28Z"
+}
